@@ -1,0 +1,6 @@
+Array
+(
+    [mobile] => 8122852121
+    [fullName] => yuvanika
+    [email] => 
+)
